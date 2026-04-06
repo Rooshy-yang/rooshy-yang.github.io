@@ -1,0 +1,66 @@
+title: Rushuai Yang
+name: Rushuai Yang
+description: Academic homepage of Rushuai Yang
+baseurl: ""
+url: "https://rooshy-yang.github.io"
+lang: en
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+timezone: Asia/Hong_Kong
+repository: "Rooshy-yang/rooshy-yang.github.io"
+
+include:
+  - _pages
+
+collections:
+  pages:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+affiliation: Hong Kong University of Science and Technology
+role: Ph.D. Student
+location: Hong Kong
+email_label: Email
+email: ryangap@connect.ust.hk
+github_username: Rooshy-yang
+scholar_url: https://scholar.google.com/citations?user=TiHUw0UAAAAJ&hl=zh-CN
+site_url_label: Website
+google_scholar_label: Google Scholar
+profile_image: /assets/images/0X5A3016.jpeg
+contact_note: I am open to research collaborations and discussions related to reinforcement learning, embodied AI, robot learning, and vision-language-action models.
+collaboration_note: I am open to collaboration on reinforcement learning, embodied AI, robot learning, and large decision-making models.
+
+tagline: RL, VLA, and Embodied Intelligence
+
+bio: >
+  I am a Ph.D. student at the Hong Kong University of Science and Technology.
+  My research lies at the intersection of reinforcement learning, embodied AI,
+  and vision-language-action models, with a particular interest in scalable
+  training, evaluation, and real-world robotic system capabilities.
+
+homepage_headline: >
+  I work on reinforcement learning and vision-language-action models for
+  embodied intelligence, aiming to connect publishable research with scalable
+  learning pipelines and real-world robotic systems.
+
+advisor_note: >
+  My recent work spans unsupervised skill discovery, VLA post-training,
+  RL-generated trajectories for embodied pretraining, and data generation for
+  robot learning.
+
+research_interests:
+  - Reinforcement learning for embodied intelligence and robot learning
+  - Vision-language-action models and scalable embodied pretraining
+  - Post-training, evaluation, and decision-making for foundation models
+  - Real-world robotic systems, deployment constraints, and data generation
+
+service_items:
+  - Open to research collaboration in reinforcement learning, embodied AI, robot learning, and vision-language-action models
+  - Interested in discussions on scalable training, evaluation, post-training, and real-world embodied systems
+  - This page will be updated over time with verified reviewer records, invited talks, mentoring, teaching, and other academic activities

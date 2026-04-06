@@ -1,0 +1,20 @@
+- date: "Feb. 2026"
+  text: "Released ALOE on action-level off-policy evaluation for vision-language-action model post-training."
+
+- date: "Nov. 2025"
+  text: "Released Discover, Learn, and Reinforce, a framework for scaling VLA pretraining with diverse RL-generated trajectories."
+
+- date: "Sep. 2025"
+  text: "Released Beyond Human Demonstrations, exploring diffusion-based reinforcement learning for VLA training data generation."
+
+- date: "2025"
+  text: "Expanded my research from general reinforcement learning toward embodied AI, VLA training, and real-world robotic system capability."
+
+- date: "2025"
+  text: "Contributed to projects on VLA inheritance, latent action modeling, and robust embodied manipulation."
+
+- date: "2024"
+  text: "Co-authored ICML 2024 work on constrained ensemble exploration for unsupervised skill discovery."
+
+- date: "2023"
+  text: "Published Behavior Contrastive Learning for Unsupervised Skill Discovery at ICML 2023."

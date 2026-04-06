@@ -1,0 +1,52 @@
+- title: "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"
+  authors: "R. Yang, H. Wang, C. Liu, X. Yan, Y. Wang, X. Du, S. Yue, Y. Liu, C. Zhang, et al."
+  venue: "arXiv preprint"
+  year: 2026
+  url: "https://arxiv.org/abs/2602.12691"
+  selected: true
+
+- title: "Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories"
+  authors: "R. Yang, Z. Feng, T. Zhang, K. Wang, C. Zhang, L. Zhao, X. Su, Y. Chen, et al."
+  venue: "arXiv preprint"
+  year: 2025
+  url: "https://arxiv.org/abs/2511.19528"
+  selected: true
+
+- title: "Beyond Human Demonstrations: Diffusion-Based Reinforcement Learning to Generate Data for VLA Training"
+  authors: "R. Yang, H. Wei, R. Zhang, Z. Feng, X. Chen, T. Li, C. Zhang, L. Zhao, J. Bian, et al."
+  venue: "arXiv preprint"
+  year: 2025
+  url: "https://arxiv.org/abs/2509.19752"
+  selected: true
+
+- title: "Behavior Contrastive Learning for Unsupervised Skill Discovery"
+  authors: "R. Yang, C. Bai, H. Guo, S. Li, B. Zhao, Z. Wang, P. Liu, X. Li"
+  venue: "International Conference on Machine Learning (ICML)"
+  year: 2023
+  url: "https://proceedings.mlr.press/v202/yang23a.html"
+  selected: true
+
+- title: "Constrained Ensemble Exploration for Unsupervised Skill Discovery"
+  authors: "C. Bai, R. Yang, Q. Zhang, K. Xu, Y. Chen, T. Xiao, X. Li"
+  venue: "International Conference on Machine Learning (ICML)"
+  year: 2024
+  url: "https://proceedings.mlr.press/v235/bai24d.html"
+  selected: true
+
+- title: "Temporal Consistent Multi-View Perception for Robust Embodied Manipulation"
+  authors: "H. Chen, R. Yang, J. Zhang, X. Wen, Y. Chen, D. Yu, C. Bai, Z. Wang"
+  venue: "Pattern Recognition"
+  year: 2025
+  selected: false
+
+- title: "Supervised Optimism Correction: Be Confident When LLMs Are Sure"
+  authors: "J. Zhang, R. Yang, S. Liu, T. E. Lin, F. Huang, Y. Chen, Y. Li, D. Tao"
+  venue: "Association for Computational Linguistics (ACL)"
+  year: 2025
+  selected: false
+
+- title: "How Do VLAs Effectively Inherit from VLMs?"
+  authors: "C. Zhang, R. Yang, X. Chen, K. Wang, L. Zhao, Y. Chen, J. Bian"
+  venue: "arXiv preprint"
+  year: 2025
+  selected: false
