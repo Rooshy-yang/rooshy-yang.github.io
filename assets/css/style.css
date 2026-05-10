@@ -37,55 +37,14 @@ a:hover {
   min-height: 100vh;
 }
 
-.site-header {
-  border-bottom: 1px solid var(--line);
-  background: #fcfcfd;
-}
-
-.site-header__content,
 .site-main,
 .site-footer {
   width: min(calc(100% - 2rem), var(--max-width));
   margin: 0 auto;
 }
 
-.site-header__content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 1.5rem 0;
-}
-
-.site-title {
-  margin: 0;
-  font-size: 1.7rem;
-  letter-spacing: 0.01em;
-}
-
-.site-title a {
-  color: inherit;
-}
-
-.site-tagline {
-  margin: 0.25rem 0 0;
-  color: var(--muted);
-  font-size: 0.92rem;
-}
-
-.site-nav {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.site-nav a {
-  color: var(--muted);
-  font-size: 0.92rem;
-}
-
 .site-main {
-  padding: 2rem 0 3.5rem;
+  padding: 2.25rem 0 3.5rem;
 }
 
 .hero {
@@ -105,12 +64,6 @@ a:hover {
   margin: 0;
   font-size: clamp(2.2rem, 4vw, 3.3rem);
   line-height: 1.05;
-}
-
-.hero-meta {
-  margin: 0.55rem 0 1rem;
-  color: var(--muted);
-  font-size: 1rem;
 }
 
 .hero-links-inline {
@@ -289,17 +242,9 @@ a:hover {
 }
 
 @media (max-width: 800px) {
-  .site-header__content {
-    display: block;
-  }
-
   .hero {
     grid-template-columns: 1fr;
     gap: 1.5rem;
-  }
-
-  .site-nav {
-    margin-top: 1rem;
   }
 
   .hero-portrait {

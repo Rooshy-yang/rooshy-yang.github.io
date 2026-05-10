@@ -6,14 +6,15 @@ permalink: /
 <section class="hero">
   <div class="hero-copy">
     <h1 class="hero-name">{{ site.name }}</h1>
-    <p class="hero-meta">{{ site.role }} at {{ site.affiliation }}</p>
     <p>
-      Hey! I'm a Ph.D. student at the Hong Kong University of Science and
-      Technology. My research focuses on <strong>reinforcement learning</strong>,
-      <strong>embodied AI</strong>, and <strong>foundation models</strong>. My
-      recent work includes <strong>efficient exploration</strong>,
-      <strong>VLA post-training</strong>, and <strong>high-quality
-      RL-generated trajectories</strong> for embodied learning.
+      I'm a Ph.D. student at the Hong Kong University of Science and Technology
+      (2023-present). Previously, I received my bachelor's degree in Computer
+      Science from Harbin Institute of Technology. My research focuses on
+      <strong>reinforcement learning</strong>, <strong>embodied AI</strong>, and
+      <strong>foundation models</strong>. My recent work includes
+      <strong>efficient exploration</strong>, <strong>VLA post-training</strong>,
+      and <strong>high-quality RL-generated trajectories</strong> for embodied
+      learning.
     </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
