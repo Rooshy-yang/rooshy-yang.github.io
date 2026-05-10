@@ -109,18 +109,6 @@ permalink: /
 </section>
 
 <section class="section">
-  <h2>Service</h2>
-  <p class="section-intro">
-    Academic service, reviewing, and potential future community contributions.
-  </p>
-  <ul class="interest-list">
-    {% for item in site.service_items %}
-      <li>{{ item }}</li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section class="section">
   <h2>Contact</h2>
   <p>
     I am open to research collaborations and discussions related to
