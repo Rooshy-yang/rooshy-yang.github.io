@@ -4,40 +4,38 @@ permalink: /
 ---
 
 <section class="hero">
-  <div>
-    <p class="eyebrow">{{ site.role }} at {{ site.affiliation }}</p>
-    <h2>{{ site.name }}</h2>
-    <p class="lead">{{ site.homepage_headline }}</p>
-    <p>{{ site.bio }}</p>
+  <div class="hero-copy">
+    <h1 class="hero-name">{{ site.name }}</h1>
+    <p class="hero-meta">{{ site.role }} at {{ site.affiliation }}</p>
     <p>
-      My recent work includes unsupervised skill discovery, VLA post-training,
-      RL-generated trajectories for embodied pretraining, and diffusion-based
-      data generation for robot learning.
+      Hey! I'm a Ph.D. student at the Hong Kong University of Science and
+      Technology. My research focuses on <strong>reinforcement learning</strong>,
+      <strong>embodied AI</strong>, and
+      <strong>vision-language-action models</strong>.
+    </p>
+    <p>
+      More specifically, I am interested in scalable training, post-training,
+      evaluation, and data generation for embodied agents. My recent work
+      includes unsupervised skill discovery, VLA post-training, RL-generated
+      trajectories for embodied pretraining, and robot learning systems.
+    </p>
+    <p class="hero-links-inline">
+      {% if site.email != "" %}
+        <a href="mailto:{{ site.email }}">Email</a> |
+      {% endif %}
+      <a href="{{ site.scholar_url }}">{{ site.google_scholar_label }}</a> |
+      <a href="https://github.com/{{ site.github_username }}">GitHub</a> |
+      <a href="{{ '/publications/' | relative_url }}">Publications</a> |
+      <a href="{{ '/news/' | relative_url }}">News</a>
     </p>
   </div>
 
-  <aside class="hero-card">
+  <aside class="hero-portrait">
     {% if site.profile_image != "" %}
       <img class="profile-image" src="{{ site.profile_image | relative_url }}" alt="Portrait of {{ site.name }}">
     {% else %}
       <div class="profile-avatar" aria-hidden="true">RY</div>
     {% endif %}
-    <h2>Contact</h2>
-    <ul class="meta-list">
-      <li><strong>{{ site.role }}</strong></li>
-      <li><strong>Affiliation:</strong> {{ site.affiliation }}</li>
-      <li><strong>Location:</strong> {{ site.location }}</li>
-      <li><strong>Focus:</strong> RL, VLA, Embodied AI</li>
-    </ul>
-
-    <ul class="hero-links">
-      {% if site.email != "" %}
-        <li><a href="mailto:{{ site.email }}">{{ site.email_label }}</a></li>
-      {% endif %}
-      <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
-      <li><a href="{{ site.scholar_url }}">{{ site.google_scholar_label }}</a></li>
-    </ul>
-    <p class="card-note">{{ site.collaboration_note }}</p>
   </aside>
 </section>
 
@@ -108,19 +106,3 @@ permalink: /
   <p><a href="{{ '/publications/' | relative_url }}">View full publication list</a></p>
 </section>
 
-<section class="section">
-  <h2>Contact</h2>
-  <p>
-    I am open to research collaborations and discussions related to
-    reinforcement learning, embodied AI, robot learning, and
-    vision-language-action models.
-  </p>
-  <p class="muted">{{ site.contact_note }}</p>
-  <ul class="hero-links">
-    {% if site.email != "" %}
-      <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-    {% endif %}
-    <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
-    <li><a href="{{ site.scholar_url }}">Google Scholar</a></li>
-  </ul>
-</section>

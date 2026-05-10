@@ -90,47 +90,53 @@ a:hover {
 
 .hero {
   display: grid;
-  grid-template-columns: 1.5fr 1.1fr;
-  gap: 2rem;
-  align-items: start;
-  margin-bottom: 2.5rem;
+  grid-template-columns: minmax(0, 1.65fr) minmax(220px, 300px);
+  gap: 2.4rem;
+  align-items: center;
+  margin-bottom: 2.8rem;
 }
 
-.hero h1,
-.hero h2 {
-  margin-top: 0;
+.hero-copy p {
+  max-width: 43rem;
+  margin: 0 0 1rem;
 }
 
-.eyebrow {
-  margin: 0 0 0.45rem;
+.hero-name {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  line-height: 1.05;
+}
+
+.hero-meta {
+  margin: 0.7rem 0 1.25rem;
   color: var(--muted);
-  font-size: 0.88rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: 1rem;
 }
 
-.lead {
-  margin-bottom: 1rem;
-  color: var(--text);
-  font-size: 1.04rem;
+.hero-links-inline {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.98rem;
 }
 
-.hero-card {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 1.35rem;
-  background: #fdfdfd;
+.hero-links-inline a {
+  color: var(--accent);
+}
+
+.hero-portrait {
+  display: flex;
+  justify-content: center;
 }
 
 .profile-avatar {
-  width: min(100%, 240px);
+  width: min(100%, 260px);
   aspect-ratio: 4 / 5;
-  border-radius: 16px;
+  border-radius: 999px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 1rem;
-  background: var(--accent-soft);
+  background: #f2f4f8;
   color: var(--accent);
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -138,15 +144,15 @@ a:hover {
 }
 
 .profile-image {
-  width: min(100%, 240px);
+  width: min(100%, 260px);
   aspect-ratio: 4 / 5;
   height: auto;
   display: block;
-  margin: 0 auto 1.1rem;
-  border-radius: 8px;
+  margin: 0 auto;
+  border-radius: 999px;
   object-fit: cover;
-  object-position: center top;
-  border: 1px solid var(--line);
+  object-position: center center;
+  border: 0;
 }
 
 .hero-links,
@@ -182,12 +188,6 @@ a:hover {
 
 .meta-list li + li {
   margin-top: 0.35rem;
-}
-
-.card-note {
-  margin: 1rem 0 0;
-  color: var(--muted);
-  font-size: 0.92rem;
 }
 
 .muted {
@@ -281,10 +281,6 @@ a:hover {
   margin-top: 0;
 }
 
-.hero p {
-  max-width: 40rem;
-}
-
 .site-footer {
   border-top: 1px solid var(--line);
   color: var(--muted);
@@ -293,17 +289,20 @@ a:hover {
 }
 
 @media (max-width: 800px) {
-  .site-header__content,
+  .site-header__content {
+    display: block;
+  }
+
   .hero {
     grid-template-columns: 1fr;
-    display: block;
+    gap: 1.5rem;
   }
 
   .site-nav {
     margin-top: 1rem;
   }
 
-  .hero-card {
-    margin-top: 1.25rem;
+  .hero-portrait {
+    justify-content: flex-start;
   }
 }
