@@ -9,12 +9,12 @@ permalink: /
     <p>
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
       (2023-present). Previously, I received my bachelor's degree in Computer
-      Science from Harbin Institute of Technology. My research focuses on
-      <strong>reinforcement learning</strong>, <strong>embodied AI</strong>, and
-      <strong>foundation models</strong>. My recent work includes
-      <strong>efficient exploration</strong>, <strong>VLA post-training</strong>,
-      and <strong>high-quality RL-generated trajectories</strong> for embodied
-      learning.
+      Science from Harbin Institute of Technology (2019-2023). My research
+      focuses on <strong>reinforcement learning</strong>,
+      <strong>embodied AI</strong>, and <strong>foundation models</strong>. My
+      recent work includes <strong>efficient agent exploration</strong>,
+      <strong>VLA post-training</strong>, and <strong>high-quality
+      RL-generated trajectories</strong> for embodied learning.
     </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
