@@ -241,6 +241,11 @@ a:hover {
   padding: 1.25rem 0 2rem;
 }
 
+.site-stats {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
 @media (max-width: 800px) {
   .hero {
     grid-template-columns: 1fr;
