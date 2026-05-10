@@ -10,14 +10,9 @@ permalink: /
     <p class="lead">{{ site.homepage_headline }}</p>
     <p>{{ site.bio }}</p>
     <p>
-      My goal is to build intelligent decision-making systems that are not only
-      publishable, but also robust under real embodied constraints, scalable in
-      training and evaluation, and useful for practical robotic capabilities.
-    </p>
-    <p>
-      More broadly, I am interested in how reinforcement learning and foundation
-      models can support embodied agents that generalize beyond benchmarks and
-      operate more reliably in real-world settings.
+      My recent work includes unsupervised skill discovery, VLA post-training,
+      RL-generated trajectories for embodied pretraining, and diffusion-based
+      data generation for robot learning.
     </p>
   </div>
 
@@ -27,7 +22,7 @@ permalink: /
     {% else %}
       <div class="profile-avatar" aria-hidden="true">RY</div>
     {% endif %}
-    <h2>Follow</h2>
+    <h2>Contact</h2>
     <ul class="meta-list">
       <li><strong>{{ site.role }}</strong></li>
       <li><strong>Affiliation:</strong> {{ site.affiliation }}</li>
@@ -58,20 +53,17 @@ permalink: /
 <section class="section">
   <h2>Biography</h2>
   <p>
-    I am a Ph.D. student at the Hong Kong University of Science and Technology,
-    where I work on reinforcement learning, embodied intelligence, and
-    vision-language-action models. I am especially interested in bridging core
-    research ideas with scalable training pipelines, rigorous evaluation, and
-    system-level considerations for real robotic environments.
+    I am a Ph.D. student at the Hong Kong University of Science and Technology.
+    My research focuses on reinforcement learning, embodied intelligence, and
+    vision-language-action models, with an emphasis on scalable training,
+    evaluation, and robot learning.
   </p>
   <p>
-    My recent work includes unsupervised skill discovery, VLA post-training,
-    RL-generated trajectories for embodied pretraining, and diffusion-based data
-    generation for robot learning. Through these projects, I aim to build a
-    research profile that connects decision-making theory, large-scale learning,
-    and embodied system capability. I am particularly interested in research
-    that can scale beyond narrow benchmarks and support stronger real-world
-    robotic performance.
+    More specifically, I am interested in how reinforcement learning and
+    large-scale decision-making models can support more capable embodied agents.
+    My recent work spans unsupervised skill discovery, VLA post-training,
+    RL-generated trajectories for embodied pretraining, and data generation for
+    robot learning.
   </p>
   <p class="muted">{{ site.advisor_note }}</p>
 </section>
