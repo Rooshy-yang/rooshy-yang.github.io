@@ -10,13 +10,10 @@ permalink: /
     <p>
       Hey! I'm a Ph.D. student at the Hong Kong University of Science and
       Technology. My research focuses on <strong>reinforcement learning</strong>,
-      <strong>embodied AI</strong>, and
-      <strong>vision-language-action models</strong>.
-    </p>
-    <p>
-      My recent work includes unsupervised skill discovery, VLA post-training,
-      RL-generated trajectories for embodied pretraining, and data generation
-      for robot learning.
+      <strong>embodied AI</strong>, and <strong>foundation models</strong>. My
+      recent work includes <strong>efficient exploration</strong>,
+      <strong>VLA post-training</strong>, and <strong>high-quality
+      RL-generated trajectories</strong> for embodied learning.
     </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
