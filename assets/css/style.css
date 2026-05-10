@@ -85,20 +85,20 @@ a:hover {
 }
 
 .site-main {
-  padding: 2.5rem 0 4rem;
+  padding: 2rem 0 3.5rem;
 }
 
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(220px, 300px);
-  gap: 2.4rem;
+  gap: 1.9rem;
   align-items: center;
-  margin-bottom: 2.8rem;
+  margin-bottom: 2.1rem;
 }
 
 .hero-copy p {
   max-width: 43rem;
-  margin: 0 0 1rem;
+  margin: 0 0 0.8rem;
 }
 
 .hero-name {
@@ -108,13 +108,13 @@ a:hover {
 }
 
 .hero-meta {
-  margin: 0.7rem 0 1.25rem;
+  margin: 0.55rem 0 1rem;
   color: var(--muted);
   font-size: 1rem;
 }
 
 .hero-links-inline {
-  margin-top: 1.25rem;
+  margin-top: 0.9rem;
   color: var(--muted);
   font-size: 0.98rem;
 }
@@ -173,12 +173,12 @@ a:hover {
 }
 
 .section {
-  margin-top: 2.25rem;
+  margin-top: 1.8rem;
 }
 
 .section h2 {
-  margin-bottom: 0.8rem;
-  font-size: 1.3rem;
+  margin-bottom: 0.55rem;
+  font-size: 1.22rem;
 }
 
 .section-intro {
