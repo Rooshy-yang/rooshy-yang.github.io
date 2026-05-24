@@ -9,8 +9,9 @@ permalink: /
     <p>
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
       (2023–present). Previously, I received my bachelor's degree in Computer
-      Science from Harbin Institute of Technology (2019–2023). I am interested
-      in how to train a policy beyond human supervision.
+      Science from Harbin Institute of Technology (2019–2023). When supervision
+      alone is insufficient, I study how to reliably enable physical agents to
+      learn through their own experience.
     </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
