@@ -36,16 +36,20 @@ permalink: /
 <section class="section">
   <h2>Research Highlights</h2>
   <p class="section-intro">
-    Selected work organized by research theme. Together, these lines of work
-    study autonomous exploration, RL-driven VLA training, and reliable
-    improvement on real robots.
+    Selected work by research theme, from skill discovery to real-robot
+    post-training.
   </p>
 
   {% assign topics = site.data.research_topics | sort: "order" %}
   {% for topic in topics %}
     <article class="research-theme">
       <header class="research-theme-header">
-        <h3 class="research-theme-title">{{ topic.title }}</h3>
+        <div class="research-theme-heading">
+          {% if topic.time_slot %}
+            <span class="research-theme-slot">{{ topic.time_slot }}</span>
+          {% endif %}
+          <h3 class="research-theme-title">{{ topic.title }}</h3>
+        </div>
         <p class="research-theme-summary">{{ topic.summary | strip }}</p>
       </header>
 

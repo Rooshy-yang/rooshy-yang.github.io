@@ -201,10 +201,31 @@ a:hover {
   margin-bottom: 0.75rem;
 }
 
+.research-theme-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.research-theme-slot {
+  flex-shrink: 0;
+  padding: 0.12rem 0.48rem;
+  border-radius: 999px;
+  background: #f3f4f6;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
 .research-theme-title {
-  margin: 0 0 0.35rem;
-  font-size: 1.08rem;
+  margin: 0;
+  font-size: 1.05rem;
   color: var(--accent);
+  font-weight: 600;
+  line-height: 1.45;
 }
 
 .research-theme-summary {
