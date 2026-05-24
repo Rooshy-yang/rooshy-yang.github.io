@@ -8,14 +8,30 @@ permalink: /
     <h1 class="hero-name">{{ site.name }}</h1>
     <p>
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
-      (2023-present). Previously, I received my bachelor's degree in Computer
-      Science from Harbin Institute of Technology (2019-2023). My research
-      focuses on <strong>reinforcement learning</strong>,
-      <strong>embodied AI</strong>, and <strong>foundation models</strong>. My
-      recent work includes <strong>efficient agent exploration</strong>,
-      <strong>VLA post-training</strong>, and <strong>high-quality
-      RL-generated trajectories</strong> for embodied learning.
+      (2023–present). Previously, I received my bachelor's degree in Computer
+      Science from Harbin Institute of Technology (2019–2023). I am interested
+      in how to train a policy beyond human supervision.
     </p>
+    <p>My recent work includes:</p>
+    <ul class="hero-work-list">
+      <li>
+        learning new skills through autonomous exploration, including
+        <a href="https://proceedings.mlr.press/v202/yang23a.html">Behavior Contrastive Learning for Unsupervised Skill Discovery</a>
+        (ICML 2023) and
+        <a href="https://proceedings.mlr.press/v235/bai24d.html">Constrained Ensemble Exploration for Unsupervised Skill Discovery</a>
+        (ICML 2024);
+      </li>
+      <li>
+        using RL to discover effective skills that improve VLA generalization, as in
+        <a href="https://arxiv.org/abs/2509.19752">Beyond Human Demonstrations</a>
+        and
+        <a href="https://arxiv.org/abs/2511.19528">Discover, Learn, and Reinforce</a>;
+      </li>
+      <li>
+        enabling stable evolution of vision-language-action models in real robotic settings, as in
+        <a href="https://arxiv.org/abs/2602.12691">ALOE</a>.
+      </li>
+    </ul>
     <p class="hero-links-inline">
       {% if site.email != "" %}
         <a href="mailto:{{ site.email }}">Email</a> |
@@ -41,39 +57,6 @@ permalink: /
   <ul class="interest-list">
     {% for item in site.research_interests %}
       <li>{{ item }}</li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section class="section">
-  <h2>Selected Publications</h2>
-  <ul class="publication-list card-list">
-    {% assign selected_publications = site.data.publications | where: "selected", true %}
-    {% for pub in selected_publications limit:4 %}
-      <li>
-        <div class="publication-title">
-          {% if pub.url %}
-            <a href="{{ pub.url }}">{{ pub.title }}</a>
-          {% else %}
-            {{ pub.title }}
-          {% endif %}
-        </div>
-        <div>{{ pub.authors }}</div>
-        <div class="publication-meta">{{ pub.venue }}, {{ pub.year }}</div>
-      </li>
-    {% endfor %}
-  </ul>
-  <p><a href="{{ '/publications/' | relative_url }}">View full publication list</a></p>
-</section>
-
-<section class="section">
-  <h2>News</h2>
-  <ul class="news-list card-list">
-    {% for item in site.data.news limit:4 %}
-      <li>
-        <strong>{{ item.date }}</strong><br>
-        <span>{{ item.text }}</span>
-      </li>
     {% endfor %}
   </ul>
 </section>

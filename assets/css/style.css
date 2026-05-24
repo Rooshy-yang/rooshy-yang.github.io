@@ -66,6 +66,16 @@ a:hover {
   line-height: 1.05;
 }
 
+.hero-work-list {
+  max-width: 43rem;
+  margin: 0 0 0.8rem;
+  padding-left: 1.25rem;
+}
+
+.hero-work-list li + li {
+  margin-top: 0.55rem;
+}
+
 .hero-links-inline {
   margin-top: 0.9rem;
   color: var(--muted);
