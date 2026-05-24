@@ -12,26 +12,6 @@ permalink: /
       Science from Harbin Institute of Technology (2019–2023). I am interested
       in how to train a policy beyond human supervision.
     </p>
-    <p>My recent work includes:</p>
-    <ul class="hero-work-list">
-      <li>
-        learning new skills through autonomous exploration, including
-        <a href="https://proceedings.mlr.press/v202/yang23a.html">Behavior Contrastive Learning for Unsupervised Skill Discovery</a>
-        (ICML 2023) and
-        <a href="https://proceedings.mlr.press/v235/bai24d.html">Constrained Ensemble Exploration for Unsupervised Skill Discovery</a>
-        (ICML 2024);
-      </li>
-      <li>
-        using RL to discover effective skills that improve VLA generalization, as in
-        <a href="https://arxiv.org/abs/2509.19752">Beyond Human Demonstrations</a>
-        and
-        <a href="https://arxiv.org/abs/2511.19528">Discover, Learn, and Reinforce</a>;
-      </li>
-      <li>
-        enabling stable evolution of vision-language-action models in real robotic settings, as in
-        <a href="https://arxiv.org/abs/2602.12691">ALOE</a>.
-      </li>
-    </ul>
     <p class="hero-links-inline">
       {% if site.email != "" %}
         <a href="mailto:{{ site.email }}">Email</a> |
@@ -53,6 +33,39 @@ permalink: /
 </section>
 
 <section class="section">
+  <h2>Research Highlights</h2>
+  <p class="section-intro">
+    Selected work organized by research theme. Together, these lines of work
+    study autonomous exploration, RL-driven VLA training, and reliable
+    improvement on real robots.
+  </p>
+
+  {% assign topics = site.data.research_topics | sort: "order" %}
+  {% for topic in topics %}
+    <article class="research-theme">
+      <header class="research-theme-header">
+        <h3 class="research-theme-title">{{ topic.title }}</h3>
+        <p class="research-theme-summary">{{ topic.summary | strip }}</p>
+      </header>
+
+      <ul class="publication-list publication-featured">
+        {% for paper_title in topic.papers %}
+          {% for pub in site.data.publications %}
+            {% if pub.title == paper_title %}
+              {% include publication-item.html pub=pub badge=pub.year %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </ul>
+    </article>
+  {% endfor %}
+
+  <p class="research-theme-footer">
+    <a href="{{ '/publications/' | relative_url }}">View full publication list</a>
+  </p>
+</section>
+
+<section class="section">
   <h2>Research Interests</h2>
   <ul class="interest-list">
     {% for item in site.research_interests %}
@@ -60,4 +73,3 @@ permalink: /
     {% endfor %}
   </ul>
 </section>
-

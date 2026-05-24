@@ -1,0 +1,16 @@
+<li>
+  <div class="publication-heading">
+    <div class="publication-title">
+      {% if include.pub.url %}
+        <a href="{{ include.pub.url }}">{{ include.pub.title }}</a>
+      {% else %}
+        {{ include.pub.title }}
+      {% endif %}
+    </div>
+    {% if include.badge %}
+      <span class="publication-badge">{{ include.badge }}</span>
+    {% endif %}
+  </div>
+  <div>{{ include.pub.authors }}</div>
+  <div class="publication-meta">{{ include.pub.venue }}, {{ include.pub.year }}</div>
+</li>

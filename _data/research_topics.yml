@@ -1,0 +1,32 @@
+- id: skill_discovery
+  order: 1
+  title: "Unsupervised Skill Discovery"
+  summary: >
+    How can agents acquire new skills without human supervision? I study
+    exploration-driven objectives that discover diverse, reusable behaviors in
+    unstructured environments.
+  papers:
+    - "Behavior Contrastive Learning for Unsupervised Skill Discovery"
+    - "Constrained Ensemble Exploration for Unsupervised Skill Discovery"
+
+- id: vla_rl
+  order: 2
+  title: "RL for Vision-Language-Action Models"
+  summary: >
+    Human demonstrations alone are often insufficient for robust embodied
+    policies. I study how reinforcement learning can discover effective skills
+    and generate diverse trajectories that improve VLA training and
+    generalization.
+  papers:
+    - "Beyond Human Demonstrations: Diffusion-Based Reinforcement Learning to Generate Data for VLA Training"
+    - "Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories"
+
+- id: real_robot
+  order: 3
+  title: "Real-Robot Post-Training & Evaluation"
+  summary: >
+    Physical deployment introduces distribution shift, safety constraints, and
+    costly on-robot data collection. I work on evaluation and post-training
+    methods that enable stable improvement of VLAs in real robotic settings.
+  papers:
+    - "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"

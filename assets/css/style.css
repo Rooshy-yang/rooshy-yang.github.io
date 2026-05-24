@@ -66,16 +66,6 @@ a:hover {
   line-height: 1.05;
 }
 
-.hero-work-list {
-  max-width: 43rem;
-  margin: 0 0 0.8rem;
-  padding-left: 1.25rem;
-}
-
-.hero-work-list li + li {
-  margin-top: 0.55rem;
-}
-
 .hero-links-inline {
   margin-top: 0.9rem;
   color: var(--muted);
@@ -197,6 +187,36 @@ a:hover {
 
 .publication-featured li + li {
   margin-top: 0.8rem;
+}
+
+.research-theme {
+  margin-top: 1.55rem;
+}
+
+.research-theme:first-of-type {
+  margin-top: 1rem;
+}
+
+.research-theme-header {
+  margin-bottom: 0.75rem;
+}
+
+.research-theme-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.08rem;
+  color: var(--accent);
+}
+
+.research-theme-summary {
+  margin: 0;
+  max-width: 44rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.research-theme-footer {
+  margin: 1.2rem 0 0;
 }
 
 .publication-year-groups {
