@@ -35,12 +35,8 @@ permalink: /
 
 <section class="section">
   <h2>Research Highlights</h2>
-  <p class="section-intro">
-    Selected work by research theme, from skill discovery to real-robot
-    post-training.
-  </p>
 
-  {% assign topics = site.data.research_topics | sort: "order" %}
+  {% assign topics = site.data.research_topics | sort: "order" | reverse %}
   {% for topic in topics %}
     <article class="research-theme">
       <header class="research-theme-header">
