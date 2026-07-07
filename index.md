@@ -15,7 +15,7 @@ permalink: /
     </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
-        <a href="mailto:{{ site.email }}">Email</a> |
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a> |
       {% endif %}
       <a href="{{ site.scholar_url }}">{{ site.google_scholar_label }}</a> |
       <a href="https://github.com/{{ site.github_username }}">GitHub</a> |
