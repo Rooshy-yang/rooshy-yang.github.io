@@ -92,3 +92,24 @@ The current version is personalized around:
 
 You can continue editing `_data/publications.yml` and `_data/news.yml` as your
 latest papers and milestones arrive.
+
+### Publication media previews
+
+Representative publication cards can show an optional image or video on the
+left, with the existing title, authors, venue, and links on the right. Add a
+`media` block to an entry in `_data/publications.yml`:
+
+```yml
+- title: "Example Paper Title"
+  authors: "A. Author, B. Author"
+  venue: "Conference"
+  year: 2026
+  selected: true
+  media:
+    type: image
+    src: /assets/images/publications/example.jpg
+    alt: "Example paper preview"
+```
+
+For videos, use `type: video` and point `src` to an MP4/WebM file, for example
+`/assets/videos/publications/example.mp4`.

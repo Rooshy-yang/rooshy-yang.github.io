@@ -203,6 +203,33 @@ a:hover {
   margin-top: 0.8rem;
 }
 
+.publication-item-with-media {
+  display: grid;
+  grid-template-columns: minmax(180px, 30%) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.publication-media {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.publication-media-element {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+}
+
+.publication-media-caption {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .research-theme {
   margin-top: 1.55rem;
 }
@@ -319,5 +346,9 @@ a:hover {
 
   .hero-portrait {
     justify-content: flex-start;
+  }
+
+  .publication-item-with-media {
+    grid-template-columns: 1fr;
   }
 }

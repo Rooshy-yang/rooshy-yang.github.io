@@ -1,21 +1,62 @@
-<li>
-  <div class="publication-heading">
-    <div class="publication-title">
-      {% if include.pub.url %}
-        <a href="{{ include.pub.url }}">{{ include.pub.title }}</a>
+{% assign media = include.pub.media %}
+{% assign has_media = false %}
+{% if media and media.src %}
+  {% assign has_media = true %}
+{% endif %}
+
+<li class="publication-item{% if has_media %} publication-item-with-media{% endif %}">
+  {% if has_media %}
+    {% assign media_src = media.src %}
+    {% assign media_url = media_src %}
+    {% unless media_src contains "://" %}
+      {% assign media_url = media_src | relative_url %}
+    {% endunless %}
+    <div class="publication-media">
+      {% if media.type == "video" %}
+        <video
+          class="publication-media-element"
+          {% if media.poster %}poster="{{ media.poster | relative_url }}"{% endif %}
+          controls
+          muted
+          playsinline
+          preload="metadata"
+        >
+          <source src="{{ media_url }}">
+          Your browser does not support the video tag.
+        </video>
       {% else %}
-        {{ include.pub.title }}
+        <img
+          class="publication-media-element"
+          src="{{ media_url }}"
+          alt="{{ media.alt | default: include.pub.title }}"
+          loading="lazy"
+        >
       {% endif %}
     </div>
-    {% if include.badge %}
-      <span class="publication-badge">{{ include.badge }}</span>
-    {% endif %}
-  </div>
-  <div>{{ include.pub.authors }}</div>
-  <div class="publication-meta">
-    {{ include.pub.venue }}, {{ include.pub.year }}
-    {% if include.pub.demo_url %}
-      · <a href="{{ include.pub.demo_url }}">Demo</a>
+  {% endif %}
+
+  <div class="publication-content">
+    <div class="publication-heading">
+      <div class="publication-title">
+        {% if include.pub.url %}
+          <a href="{{ include.pub.url }}">{{ include.pub.title }}</a>
+        {% else %}
+          {{ include.pub.title }}
+        {% endif %}
+      </div>
+      {% if include.badge %}
+        <span class="publication-badge">{{ include.badge }}</span>
+      {% endif %}
+    </div>
+    <div>{{ include.pub.authors }}</div>
+    <div class="publication-meta">
+      {{ include.pub.venue }}, {{ include.pub.year }}
+      {% if include.pub.demo_url %}
+        · <a href="{{ include.pub.demo_url }}">Demo</a>
+      {% endif %}
+    </div>
+    {% if media.caption %}
+      <div class="publication-media-caption">{{ media.caption }}</div>
     {% endif %}
   </div>
 </li>
