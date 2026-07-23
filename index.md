@@ -6,6 +6,7 @@ permalink: /
 <section class="hero">
   <div class="hero-copy">
     <h1 class="hero-name">{{ site.name }}</h1>
+    <p class="hero-role">{{ site.role }}, {{ site.affiliation_short }}</p>
     <p>
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
       (2023–present). Previously, I received my bachelor's degree in Computer
@@ -64,13 +65,4 @@ permalink: /
   <p class="research-theme-footer">
     <a href="{{ '/publications/' | relative_url }}">View full publication list</a>
   </p>
-</section>
-
-<section class="section">
-  <h2>Research Interests</h2>
-  <ul class="interest-list">
-    {% for item in site.research_interests %}
-      <li>{{ item }}</li>
-    {% endfor %}
-  </ul>
 </section>

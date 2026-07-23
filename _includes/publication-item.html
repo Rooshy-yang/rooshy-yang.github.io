@@ -12,5 +12,10 @@
     {% endif %}
   </div>
   <div>{{ include.pub.authors }}</div>
-  <div class="publication-meta">{{ include.pub.venue }}, {{ include.pub.year }}</div>
+  <div class="publication-meta">
+    {{ include.pub.venue }}, {{ include.pub.year }}
+    {% if include.pub.project_url %}
+      · <a href="{{ include.pub.project_url }}">Project</a>
+    {% endif %}
+  </div>
 </li>

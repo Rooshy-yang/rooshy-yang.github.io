@@ -18,20 +18,7 @@ permalink: /publications/
   <ul class="publication-list publication-featured">
     {% assign selected_publications = site.data.publications | where: "selected", true | sort: "year" | reverse %}
     {% for pub in selected_publications %}
-      <li>
-        <div class="publication-heading">
-          <div class="publication-title">
-            {% if pub.url %}
-              <a href="{{ pub.url }}">{{ pub.title }}</a>
-            {% else %}
-              {{ pub.title }}
-            {% endif %}
-          </div>
-          <span class="publication-badge">Selected</span>
-        </div>
-        <div>{{ pub.authors }}</div>
-        <div class="publication-meta">{{ pub.venue }}, {{ pub.year }}</div>
-      </li>
+      {% include publication-item.html pub=pub badge="Selected" %}
     {% endfor %}
   </ul>
 </section>
@@ -64,7 +51,12 @@ permalink: /publications/
           {% endif %}
         </div>
         <div>{{ pub.authors }}</div>
-        <div class="publication-meta">{{ pub.venue }}</div>
+        <div class="publication-meta">
+          {{ pub.venue }}
+          {% if pub.project_url %}
+            · <a href="{{ pub.project_url }}">Project</a>
+          {% endif %}
+        </div>
       </div>
     {% endfor %}
   </div>

@@ -1,6 +1,8 @@
 title: Rushuai Yang
 name: Rushuai Yang
-description: Academic homepage of Rushuai Yang
+description: >
+  Ph.D. student at HKUST studying how to reliably enable physical agents to
+  learn through their own experience when supervision alone is insufficient.
 baseurl: ""
 url: "https://rooshy-yang.github.io"
 lang: en
@@ -24,6 +26,7 @@ defaults:
       layout: default
 
 affiliation: Hong Kong University of Science and Technology
+affiliation_short: HKUST
 role: Ph.D. Student
 location: Hong Kong
 email_label: Email
@@ -39,9 +42,8 @@ collaboration_note: I am open to collaboration on reinforcement learning, embodi
 tagline: RL, VLA, and Embodied Intelligence
 
 bio: >
-  I am a Ph.D. student at the Hong Kong University of Science and Technology,
-  working on reinforcement learning, embodied AI, and vision-language-action
-  models.
+  Ph.D. student at HKUST studying how to reliably enable physical agents to
+  learn through their own experience when supervision alone is insufficient.
 
 homepage_headline: >
   Research in reinforcement learning, embodied AI, and vision-language-action

@@ -3,6 +3,7 @@
   venue: "arXiv preprint"
   year: 2026
   url: "https://arxiv.org/abs/2607.10369"
+  project_url: "https://agibottech.github.io/vine/"
   selected: true
 
 - title: "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"

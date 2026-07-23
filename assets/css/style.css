@@ -66,6 +66,12 @@ a:hover {
   line-height: 1.05;
 }
 
+.hero-role {
+  margin: 0.4rem 0 0.85rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
 .hero-links-inline {
   margin-top: 0.9rem;
   color: var(--muted);
