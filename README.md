@@ -113,7 +113,9 @@ left, with the existing title, authors, venue, and links on the right. Add a
 
 For videos, use `type: video` and point `src` to an MP4/WebM file, for example
 `/assets/videos/publications/example.mp4`. You can also add a `poster` image
-that appears before the video is played:
+that appears before the video is played. Videos autoplay muted and loop by
+default for compact paper-preview cards; add `controls: true` if playback
+controls are needed.
 
 ```yml
   media:
@@ -121,4 +123,5 @@ that appears before the video is played:
     src: /assets/videos/publications/example.mp4
     poster: /assets/images/publications/example.jpg
     alt: "Example paper video preview"
+    controls: true
 ```

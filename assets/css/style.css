@@ -230,8 +230,15 @@ a:hover {
   width: 100%;
   aspect-ratio: 16 / 9;
   display: block;
-  object-fit: contain;
   background: #ffffff;
+}
+
+.publication-media-video {
+  object-fit: cover;
+}
+
+.publication-media-image {
+  object-fit: contain;
 }
 
 .publication-content {

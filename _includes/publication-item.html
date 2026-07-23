@@ -14,19 +14,23 @@
     <div class="publication-media">
       {% if media.type == "video" %}
         <video
-          class="publication-media-element"
+          class="publication-media-element publication-media-video"
           {% if media.poster %}poster="{{ media.poster | relative_url }}"{% endif %}
-          controls
+          aria-label="{{ media.alt | default: include.pub.title }}"
+          {% if media.controls %}controls{% endif %}
+          autoplay
+          loop
           muted
           playsinline
           preload="metadata"
+          disablepictureinpicture
         >
-          <source src="{{ media_url }}">
+          <source src="{{ media_url }}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
       {% else %}
         <img
-          class="publication-media-element"
+          class="publication-media-element publication-media-image"
           src="{{ media_url }}"
           alt="{{ media.alt | default: include.pub.title }}"
           loading="lazy"
