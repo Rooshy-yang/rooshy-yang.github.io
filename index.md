@@ -11,8 +11,10 @@ permalink: /
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
       (2023–present). Previously, I received my bachelor's degree in Computer
       Science from Harbin Institute of Technology (2019–2023).
-      I study how embodied agents can learn beyond human supervision—through
-      exploration, reinforcement learning, and real-world interaction.
+      I study how to build real-robot reinforcement learning systems that can
+      be deployed quickly, generalize across tasks and environments, scale with
+      data and interaction, and automate continual improvement on physical
+      hardware.
     </p>
     <p class="hero-career">
       Expected Ph.D. completion in {{ site.expected_graduation }}.
