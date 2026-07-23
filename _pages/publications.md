@@ -53,8 +53,8 @@ permalink: /publications/
         <div>{{ pub.authors }}</div>
         <div class="publication-meta">
           {{ pub.venue }}
-          {% if pub.project_url %}
-            · <a href="{{ pub.project_url }}">Project</a>
+          {% if pub.demo_url %}
+            · <a href="{{ pub.demo_url }}">Demo</a>
           {% endif %}
         </div>
       </div>
