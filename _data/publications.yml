@@ -30,6 +30,10 @@
   year: 2025
   url: "https://arxiv.org/abs/2511.19528"
   selected: true
+  media:
+    type: image
+    src: /assets/images/publications/dlr-framework-02.png
+    alt: "DLR framework overview"
 
 - title: "Beyond Human Demonstrations: Diffusion-Based Reinforcement Learning to Generate Data for VLA Training"
   authors: "R. Yang, H. Wei, R. Zhang, Z. Feng, X. Chen, T. Li, C. Zhang, L. Zhao, J. Bian, et al."
@@ -37,6 +41,10 @@
   year: 2025
   url: "https://arxiv.org/abs/2509.19752"
   selected: true
+  media:
+    type: image
+    src: /assets/images/publications/beyond-human-demo-pipeline-1.png
+    alt: "Diffusion RL-powered VLA training pipeline"
 
 - title: "Behavior Contrastive Learning for Unsupervised Skill Discovery"
   authors: "R. Yang, C. Bai, H. Guo, S. Li, B. Zhao, Z. Wang, P. Liu, X. Li"
@@ -44,6 +52,10 @@
   year: 2023
   url: "https://proceedings.mlr.press/v202/yang23a.html"
   selected: true
+  media:
+    type: image
+    src: /assets/images/publications/bcl-contrastive-process-04.png
+    alt: "BeCL contrastive estimation process"
 
 - title: "Constrained Ensemble Exploration for Unsupervised Skill Discovery"
   authors: "C. Bai, R. Yang, Q. Zhang, K. Xu, Y. Chen, T. Xiao, X. Li"
@@ -51,6 +63,10 @@
   year: 2024
   url: "https://proceedings.mlr.press/v235/bai24d.html"
   selected: true
+  media:
+    type: image
+    src: /assets/images/publications/cee-partition-exploration-04.png
+    alt: "CeSD partition exploration process"
 
 - title: "Temporal Consistent Multi-View Perception for Robust Embodied Manipulation"
   authors: "H. Chen, R. Yang, J. Zhang, X. Wen, Y. Chen, D. Yu, C. Bai, Z. Wang"
