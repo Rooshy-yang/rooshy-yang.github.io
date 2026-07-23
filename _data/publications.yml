@@ -6,8 +6,9 @@
   demo_url: "https://agibottech.github.io/vine/"
   selected: true
   media:
-    type: image
-    src: "https://agibottech.github.io/vine/images/vine_overview.png"
+    type: video
+    src: /assets/videos/publications/vine-success.mp4
+    poster: /assets/images/publications/vine-overview.png
     alt: "VINE overview"
 
 - title: "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"
@@ -18,8 +19,9 @@
   demo_url: "https://rooshy-yang.github.io/aloe/"
   selected: true
   media:
-    type: image
-    src: "https://rooshy-yang.github.io/aloe/images/teaser.png?v=20260618-method"
+    type: video
+    src: /assets/videos/publications/aloe-phone-demo.mp4
+    poster: /assets/images/publications/aloe-teaser.png
     alt: "ALOE overview"
 
 - title: "Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories"

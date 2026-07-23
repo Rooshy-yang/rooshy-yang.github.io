@@ -112,4 +112,13 @@ left, with the existing title, authors, venue, and links on the right. Add a
 ```
 
 For videos, use `type: video` and point `src` to an MP4/WebM file, for example
-`/assets/videos/publications/example.mp4`.
+`/assets/videos/publications/example.mp4`. You can also add a `poster` image
+that appears before the video is played:
+
+```yml
+  media:
+    type: video
+    src: /assets/videos/publications/example.mp4
+    poster: /assets/images/publications/example.jpg
+    alt: "Example paper video preview"
+```
