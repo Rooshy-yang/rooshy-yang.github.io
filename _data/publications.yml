@@ -5,6 +5,10 @@
   url: "https://arxiv.org/abs/2607.10369"
   demo_url: "https://agibottech.github.io/vine/"
   selected: true
+  media:
+    type: image
+    src: "https://agibottech.github.io/vine/images/vine_overview.png"
+    alt: "VINE overview"
 
 - title: "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"
   authors: "R. Yang, H. Wang, C. Liu, X. Yan, Y. Wang, X. Du, S. Yue, Y. Liu, C. Zhang, et al."
@@ -13,6 +17,10 @@
   url: "https://arxiv.org/abs/2602.12691"
   demo_url: "https://rooshy-yang.github.io/aloe/"
   selected: true
+  media:
+    type: image
+    src: "https://rooshy-yang.github.io/aloe/images/teaser.png?v=20260618-method"
+    alt: "ALOE overview"
 
 - title: "Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories"
   authors: "R. Yang, Z. Feng, T. Zhang, K. Wang, C. Zhang, L. Zhao, X. Su, Y. Chen, et al."
