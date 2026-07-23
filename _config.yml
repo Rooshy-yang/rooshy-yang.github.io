@@ -36,7 +36,13 @@ scholar_url: https://scholar.google.com/citations?user=TiHUw0UAAAAJ&hl=zh-CN
 site_url_label: Website
 google_scholar_label: Google Scholar
 profile_image: /assets/images/0X5A3016.jpeg
-contact_note: I am open to research collaborations and discussions related to reinforcement learning, embodied AI, robot learning, and vision-language-action models.
+expected_graduation: "2027"
+career_note: >
+  I am seeking full-time research roles where I can contribute to scalable
+  robot learning, VLA systems, and reliable deployment on real hardware.
+contact_note: >
+  Expected Ph.D. completion in 2027. I am seeking full-time research roles in
+  scalable robot learning, VLA systems, and reliable real-world deployment.
 collaboration_note: I am open to collaboration on reinforcement learning, embodied AI, robot learning, and large decision-making models.
 
 tagline: RL, VLA, and Embodied Intelligence

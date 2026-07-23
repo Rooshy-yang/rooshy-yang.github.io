@@ -14,6 +14,10 @@ permalink: /
       alone is insufficient, I study how to reliably enable physical agents to
       learn through their own experience.
     </p>
+    <p class="hero-career">
+      Expected Ph.D. completion in {{ site.expected_graduation }}.
+      {{ site.career_note | strip }}
+    </p>
     <p class="hero-links-inline">
       {% if site.email != "" %}
         <a href="mailto:{{ site.email }}">{{ site.email }}</a> |

@@ -72,6 +72,14 @@ a:hover {
   font-size: 1.05rem;
 }
 
+.hero-career {
+  max-width: 43rem;
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
 .hero-links-inline {
   margin-top: 0.9rem;
   color: var(--muted);
