@@ -1,3 +1,10 @@
+- title: "VINE: Taming Generative Control Policies for Reinforcement Learning"
+  authors: "R. Yang, Z. Han, H. Li, H. Wang, Z. Wu, R. Zhang, Z. Zhang, Z. Chen, X. Yan, C. Liu, Y. Chen, W. Shan, M. Yao"
+  venue: "arXiv preprint"
+  year: 2026
+  url: "https://arxiv.org/abs/2607.10369"
+  selected: true
+
 - title: "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"
   authors: "R. Yang, H. Wang, C. Liu, X. Yan, Y. Wang, X. Du, S. Yue, Y. Liu, C. Zhang, et al."
   venue: "arXiv preprint"

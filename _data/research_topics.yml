@@ -21,8 +21,9 @@
 - id: real_robot
   order: 3
   time_slot: "2025–2026"
-  title: "How can VLAs improve reliably on real robots?"
+  title: "How can physical agents keep improving reliably on real robots?"
   summary: >
-    Action-level evaluation and post-training for stable deployment.
+    Evaluation, post-training, and stable RL for continual improvement on hardware.
   papers:
+    - "VINE: Taming Generative Control Policies for Reinforcement Learning"
     - "ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training"

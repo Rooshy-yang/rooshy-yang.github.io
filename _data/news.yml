@@ -1,3 +1,6 @@
+- date: "Jul. 2026"
+  text: "Released VINE on stable value-gradient reinforcement learning for flow-matching control policies on real robots."
+
 - date: "Feb. 2026"
   text: "Released ALOE on action-level off-policy evaluation for vision-language-action model post-training."
 
