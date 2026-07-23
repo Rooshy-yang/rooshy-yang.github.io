@@ -6,7 +6,6 @@ permalink: /
 <section class="hero">
   <div class="hero-copy">
     <h1 class="hero-name">{{ site.name }}</h1>
-    <p class="hero-role">{{ site.role }}, {{ site.affiliation_short }}</p>
     <p>
       I'm a Ph.D. student at the Hong Kong University of Science and Technology
       (2023–present). Previously, I received my bachelor's degree in Computer
